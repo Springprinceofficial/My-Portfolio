@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S. Vasanthkumar — AI Developer &amp; Product Designer</title>
+<meta name="description" content="S. Vasanthkumar — AI Developer &amp; Product Designer. Turning impossible ideas into reality.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@300..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= CUSTOM CURSOR GLOW ================= -->
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__mark">SV<span class="nav__mark-dot">.</span></a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#approach">Approach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="nav__cta">Let's Talk</a>
+
+    <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="nav__mobile" id="navMobile">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#approach">Approach</a>
+    <a href="#contact">Contact</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="hero">
+    <canvas id="neuralCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+    <div class="hero__vignette" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <p class="eyebrow reveal" data-reveal>AI DEVELOPER — PRODUCT DESIGNER</p>
+      <h1 class="hero__name reveal" data-reveal>
+        <span class="hero__name-line">S. Vasanth</span>
+        <span class="hero__name-line hero__name-line--accent">kumar<span class="hero__dot">.</span></span>
+      </h1>
+      <p class="hero__tagline reveal" data-reveal>Turning Impossible Ideas Into Reality</p>
+      <p class="hero__sub reveal" data-reveal>
+        I design and build intelligent digital products — where thoughtful UX,
+        modern engineering, and applied AI meet.
+      </p>
+
+      <div class="hero__actions reveal" data-reveal>
+        <a href="#work" class="btn btn--primary">
+          <span>View My Work</span>
+        </a>
+        <a href="#contact" class="btn btn--ghost">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll to about section">
+      <span class="hero__scroll-line"></span>
+      <span class="hero__scroll-text">SCROLL</span>
+    </a>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="container">
+      <p class="eyebrow" data-reveal>ABOUT</p>
+
+      <div class="about__top">
+        <div class="about__photo reveal" data-reveal>
+          <div class="about__photo-frame">
+            <img src="images/profile.jpg" alt="S. Vasanthkumar" class="about__photo-img" loading="lazy">
+            <div class="about__photo-fallback">SV</div>
+          </div>
+        </div>
+
+        <blockquote class="about__statement reveal" data-reveal>
+          I don't just write code or design screens —
+          I build systems that <span class="text-accent">think, look,</span> and <span class="text-accent">feel</span> right.
+        </blockquote>
+      </div>
+
+      <div class="about__grid">
+        <p class="about__bio" data-reveal>
+          I'm an AI developer and product designer passionate about building intelligent
+          digital experiences that solve real-world problems. I combine thoughtful design,
+          modern technology, and user-centered thinking to create products that are simple,
+          fast, and impactful. I'm constantly learning, experimenting, and building
+          technology that makes a difference.
+        </p>
+
+        <div class="about__facts" data-reveal>
+          <div class="fact">
+            <span class="fact__label">Focus</span>
+            <span class="fact__value">AI Systems &amp; Product Design</span>
+          </div>
+          <div class="fact">
+            <span class="fact__label">Approach</span>
+            <span class="fact__value">Design-led, engineering-grounded</span>
+          </div>
+          <div class="fact">
+            <span class="fact__label">Currently</span>
+            <span class="fact__value">Building with AI-native workflows</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SELECTED WORK ================= -->
+  <section class="work" id="work">
+    <div class="container">
+      <p class="eyebrow" data-reveal>SELECTED WORK</p>
+      <h2 class="section-title" data-reveal>Ideas in motion.</h2>
+      <p class="section-lede" data-reveal>
+        A working set of AI-native products I'm designing and building right now —
+        from early concept through active development.
+      </p>
+
+      <!-- Featured project -->
+      <article class="feature-project reveal" data-reveal>
+        <div class="feature-project__media">
+          <div class="mock mock--browser">
+            <div class="mock__bar"><span></span><span></span><span></span></div>
+            <div class="mock__screen mock__screen--1">
+              <div class="mock__card"></div>
+              <div class="mock__line mock__line--w60"></div>
+              <div class="mock__line mock__line--w40"></div>
+              <div class="mock__chip-row">
+                <div class="mock__chip"></div><div class="mock__chip"></div><div class="mock__chip"></div>
+              </div>
+            </div>
+          </div>
+          <img src="images/project-forgetless.jpg" alt="ForgetLess product preview" class="feature-project__img" loading="lazy">
+        </div>
+        <div class="feature-project__info">
+          <span class="status-pill status-pill--dev">In Development</span>
+          <h3>ForgetLess — Your Second Brain</h3>
+          <p>An AI-powered personal memory assistant that helps you remember conversations,
+            tasks, documents, events, and important information through intelligent search,
+            reminders, and contextual retrieval — built to become a lifelong digital memory
+            companion, with a privacy-first architecture.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">AI / LLMs</span>
+            <span class="tag">Vector Database</span>
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">FastAPI</span>
+          </div>
+          <span class="link-soon">Link coming soon</span>
+        </div>
+      </article>
+
+      <!-- Project grid -->
+      <div class="project-grid">
+
+        <article class="pcard reveal" data-reveal>
+          <div class="pcard__media">
+            <div class="pcard__placeholder pcard__placeholder--1"></div>
+            <img src="images/project-subscription-reminder.jpg" alt="AI Subscription Reminder" class="pcard__img" loading="lazy">
+          </div>
+          <span class="status-pill status-pill--concept">Product Concept</span>
+          <h3>AI Subscription Reminder</h3>
+          <p>Automatically tracks recurring payments, predicts upcoming charges, detects
+            forgotten subscriptions, and surfaces AI-powered spending insights to help you
+            avoid unnecessary expenses.</p>
+          <div class="tag-row">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">AI Analytics</span>
+          </div>
+          <span class="link-soon">Link coming soon</span>
+        </article>
+
+        <article class="pcard reveal" data-reveal>
+          <div class="pcard__media">
+            <div class="pcard__placeholder pcard__placeholder--2"></div>
+            <img src="images/project-content-detector.jpg" alt="AI Content Detector" class="pcard__img" loading="lazy">
+          </div>
+          <span class="status-pill status-pill--research">Research &amp; Prototype</span>
+          <h3>AI Content Detector</h3>
+          <p>Analyzes text to estimate whether content is AI-generated or human-written,
+            using multiple detection methods, writing-pattern analysis, and confidence
+            scoring.</p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">NLP</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+          <span class="link-soon">Link coming soon</span>
+        </article>
+
+        <article class="pcard reveal" data-reveal>
+          <div class="pcard__media">
+            <div class="pcard__placeholder pcard__placeholder--3"></div>
+            <img src="images/project-food-waste.jpg" alt="AI Food Waste Reduction Platform" class="pcard__img" loading="lazy">
+          </div>
+          <span class="status-pill status-pill--concept">Product Research</span>
+          <h3>AI Food Waste Reduction Platform</h3>
+          <p>Connects restaurants, grocery stores, and individuals to reduce food waste
+            through surplus food sharing, demand prediction, expiration tracking, and
+            donation management.</p>
+          <div class="tag-row">
+            <span class="tag">AI</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">React</span>
+            <span class="tag">FastAPI</span>
+          </div>
+          <span class="link-soon">Link coming soon</span>
+        </article>
+
+        <article class="pcard reveal" data-reveal>
+          <div class="pcard__media">
+            <div class="pcard__placeholder pcard__placeholder--4"></div>
+            <img src="images/project-medical-assistant.jpg" alt="AI Medical Symptom Assistant" class="pcard__img" loading="lazy">
+          </div>
+          <span class="status-pill status-pill--idea">Idea Validation</span>
+          <h3>AI Medical Symptom Assistant</h3>
+          <p>Helps users understand possible health conditions based on symptoms, offers
+            educational information, and encourages professional consultation — built for
+            informational support, not diagnosis.</p>
+          <div class="tag-row">
+            <span class="tag">LLMs</span>
+            <span class="tag">Medical Knowledge Base</span>
+            <span class="tag">React</span>
+          </div>
+          <span class="link-soon">Link coming soon</span>
+        </article>
+
+      </div>
+
+      <div class="more-work" data-reveal>
+        <p class="more-work__text">More projects are on the way — this space grows as I ship.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <p class="eyebrow" data-reveal>SKILLS &amp; TOOLS</p>
+      <h2 class="section-title" data-reveal>How I think and build.</h2>
+
+      <div class="skills__group" data-reveal>
+        <h3 class="skills__group-title">AI &amp; Development Tools</h3>
+        <div class="chip-row">
+          <span class="chip">Antigravity IDE</span>
+          <span class="chip">Stitch (Google)</span>
+          <span class="chip">VLM</span>
+          <span class="chip">Google Colab</span>
+          <span class="chip">AI Prompt Engineering</span>
+          <span class="chip">ChatGPT</span>
+          <span class="chip">Gemini</span>
+          <span class="chip">Claude</span>
+        </div>
+      </div>
+
+      <div class="skills__group" data-reveal>
+        <h3 class="skills__group-title">Core Strengths</h3>
+        <div class="chip-row">
+          <span class="chip">Problem Solving</span>
+          <span class="chip">Analytical Thinking</span>
+          <span class="chip">Continuous Learning</span>
+          <span class="chip">Research</span>
+          <span class="chip">Creativity</span>
+          <span class="chip">Attention to Detail</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= APPROACH ================= -->
+  <section class="approach" id="approach">
+    <div class="container">
+      <p class="eyebrow" data-reveal>APPROACH</p>
+      <h2 class="section-title" data-reveal>From idea to impossible-made-real.</h2>
+
+      <div class="steps">
+        <div class="step reveal" data-reveal>
+          <span class="step__num">01</span>
+          <h3>Discover</h3>
+          <p>Understand the problem, the user, and the real constraints — before opening a single tool.</p>
+        </div>
+        <div class="step reveal" data-reveal>
+          <span class="step__num">02</span>
+          <h3>Design &amp; Prototype</h3>
+          <p>Move fast between wireframes, AI-assisted concepts, and interfaces people can actually feel.</p>
+        </div>
+        <div class="step reveal" data-reveal>
+          <span class="step__num">03</span>
+          <h3>Build &amp; Ship</h3>
+          <p>Turn the design into a working, production-grade product — measured, refined, shipped.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="eyebrow" data-reveal>CONTACT</p>
+      <h2 class="contact__headline" data-reveal>Let's build something<br>impossible.</h2>
+      <p class="contact__sub" data-reveal>
+        Have a project, an idea, or just want to talk AI and design? My inbox is open.
+      </p>
+
+      <div class="contact__actions" data-reveal>
+        <a href="mailto:iambad617@gmail.com" class="btn btn--primary btn--lg">
+          <span>iambad617@gmail.com</span>
+        </a>
+        <a href="#" class="btn btn--ghost btn--lg" id="resumeBtn">
+          <span>Download Résumé</span>
+        </a>
+      </div>
+
+      <div class="contact__socials" data-reveal>
+        <a href="https://www.linkedin.com/in/vasanth-kumar-339596361" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/spring._.prince" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year"></span> S. Vasanthkumar. All rights reserved.</span>
+    <a href="#top" class="footer__top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
